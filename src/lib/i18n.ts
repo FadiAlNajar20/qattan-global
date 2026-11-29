@@ -1,9 +1,9 @@
 import { en } from "@/messages/en";
 import { ar } from "@/messages/ar";
 import type { Dictionary, Locale } from "@/types";
+import { locales, defaultLocale } from "@/lib/locales";
 
-export const locales = ["en", "ar"] as const;
-export const defaultLocale: Locale = "en";
+export { locales, defaultLocale };
 
 export function isLocale(value: string): value is Locale {
   return (locales as readonly string[]).includes(value);

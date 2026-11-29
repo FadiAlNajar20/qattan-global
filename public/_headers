@@ -1,0 +1,11 @@
+# Cloudflare Pages response headers (static assets only; not applied to Functions).
+# Pages already sends X-Content-Type-Options: nosniff and
+# Referrer-Policy: strict-origin-when-cross-origin by default.
+
+# Content-hashed build output never changes for a given URL.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

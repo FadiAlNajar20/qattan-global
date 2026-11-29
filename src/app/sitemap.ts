@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://qattanglobal.com";
 
+// Required by `output: "export"`: emitted once at build time as sitemap.xml.
+export const dynamic = "force-static";
+
 // const pages = ["", "about", "history", "brands", "sectors", "partners", "gallery", "contact"];
 const pages = ["", "about", "global-partnerships", "contact"];
 const locales = ["en", "ar"];

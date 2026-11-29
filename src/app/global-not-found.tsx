@@ -1,8 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import "./globals.css";
 
-export default function NotFound() {
+export const metadata: Metadata = {
+  title: "Page not found | Qattan Global",
+};
+
+export default function GlobalNotFound() {
   return (
     <html lang="en">
       <body className="antialiased">
@@ -10,10 +15,10 @@ export default function NotFound() {
           <Image
             src="/images/logo.webp"
             alt="Qattan Global"
-            width={160}
-            height={48}
+            width={192}
+            height={64}
             className="mb-12 brightness-0 invert opacity-60"
-            style={{ width: "auto", height: "auto" }}
+            style={{ height: "auto" }}
           />
           <p className="text-8xl font-bold uppercase tracking-widest text-[var(--color-accent)] mb-4">
             404

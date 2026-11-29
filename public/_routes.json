@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/en",
+    "/en/*",
+    "/ar",
+    "/ar/*",
+    "/_next/*",
+    "/images/*",
+    "/hero2.mp4",
+    "/favicon.ico",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/404.html"
+  ]
+}
