@@ -105,11 +105,11 @@ export default function Navigation({ dict, locale }: Props) {
               <Image
                 src="/images/logo.webp"
                 alt="Qattan Global"
-                width={100}
-                height={50}
+                width={128}
+                height={43}
                 priority
                 loading="eager"
-                style={{ width: "auto", height: "auto" }}
+                style={{ height: "auto" }}
                 className={[
                   "transition-all duration-300",
                   !isSolidTheme ? "brightness-0 invert" : "",

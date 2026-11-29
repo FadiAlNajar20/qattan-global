@@ -23,6 +23,9 @@ export async function generateStaticParams() {
   return [{ locale: "en" }, { locale: "ar" }];
 }
 
+// Static export: only the locales above exist; anything else is a 404.
+export const dynamicParams = false;
+
 export async function generateMetadata({
   params,
 }: {
